@@ -2,7 +2,10 @@ node_modules/
 dist/
 dist-ssr/
 *.local
-graphify-out/
+
+# graphify: sadece graph.json izleniyor, geri kalan yerelde yeniden üretilir
+graphify-out/*
+!graphify-out/graph.json
 
 # Vite / TS önbellekleri
 .vite/
